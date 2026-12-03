@@ -1,9 +1,0 @@
-package example;
-
-public interface IOperator {
-	
-	public void doOperator(int n1, int n2) {
-		
-	}
-
-}

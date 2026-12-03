@@ -1,8 +1,0 @@
-INDEX VERSION 1.134+/Users/leejaesung/ljs/spring_init/pjt/.metadata/.plugins/org.eclipse.jdt.core
-1865797976.index
-84347370.index
-3982804627.index
-364355689.index
-1978078564.index
-2702162488.index
-548549519.index
