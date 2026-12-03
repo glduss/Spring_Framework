@@ -1,0 +1,5 @@
+# Eclipse workspace metadata
+.metadata/
+
+# Maven build output
+**/target/
