@@ -1,10 +1,27 @@
 package contact;
 
+import javax.annotation.Resource;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+
 public class ContactSearchService {
 
-	final private ContactDao contactDao;
+	// @Autowired : 멤버필드, 생성자, 메서드
+	// @Resource : 멤버필드, 생성자
 	
+	@Autowired
+	@Qualifier("usedDao")
+	// @Resource
+	private ContactDao contactDao;
+	
+	public ContactSearchService() {
+		System.out.println("Dafault constructor!!");
+	}
+	
+	// @Autowired
 	public ContactSearchService(ContactDao contactDao) {
+		System.out.println("contactDao : " + contactDao);
 		this.contactDao = contactDao;
 	}
 	
@@ -31,5 +48,12 @@ public class ContactSearchService {
 		return contactSet != null ? true : false; 
 		
 	}
+
+	// @Autowired
+	public void setContactDao(ContactDao contactDao) {
+		this.contactDao = contactDao;
+	}
+	
+	
 	
 }
